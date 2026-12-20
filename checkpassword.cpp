@@ -3,7 +3,7 @@
 #include <string>
 #include <windows.h>
 using namespace std;
-
+//ASJDNAIUSDUIASFBSDHIBFHISDBFUIBDSBFISDUFUISDUFIHSUIHFSJNVJIFBDSIUFUSDHFUDSNFBDSFDSNFSHH SUHFDUISHDFUISDHFHISI USHDFUISDHFUISDH UIHUSIH UIH
 bool checkpassword(string password) {
     bool digit = false;
     bool upper = false;
