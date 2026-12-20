@@ -27,6 +27,9 @@ int main() {
     } else {
         cout << "False password\n";
     }
+    if (password == ""){
+        cout << "no password";
+    }
 
     return 0;
 }
